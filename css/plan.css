@@ -1,0 +1,159 @@
+@charset "UTF-8";
+
+.one_room{
+    margin-top: 50px;
+}
+
+.one_room img{
+    border-radius: 10px;
+}
+
+.plan_menu{
+    margin: 80px auto 60px auto;
+}
+
+.plan_menu h4{
+    text-align: center;
+    color: #06720e;
+    font-size: 2.3rem;
+    text-shadow: 2px 2px 1px #b1f1b6, -2px 2px 1px #b1f1b6, 2px -2px 1px #b1f1b6, -2px -2px 1px #b1f1b6, 2px 0px 1px #b1f1b6, 0px 2px 1px #b1f1b6, -2px 0px 1px #b1f1b6, 0px -2px 1px #b1f1b6;
+    letter-spacing: 3px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.plan_menu01{
+    width: 87%;
+    margin: 50px auto;
+}
+
+.plan_item01_box{
+    background: url(../img/plan01_background.png) no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 9%;
+    width: 85%;
+    height: 420px;
+    margin: 5% auto;
+}
+
+.plan_item02_box{
+    background: url(../img/plan02_background.png) no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 9%;
+    width: 85%;
+    height: 420px;
+    margin: 5% auto;
+}
+
+.plan_item03_box{
+    background: url(../img/plan03_background.png) no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 9%;
+    width: 85%;
+    height: 420px;
+    margin: 5% auto;
+}
+
+.item_text{
+    display: flex;
+    width: 100%;
+}
+
+.item_img{
+    margin: 0 3%;
+}
+
+.item_img img{
+    margin-top: -10%;
+}
+
+.course_name02{
+    width: 98%;
+}
+
+.text_box{
+    text-align: left;
+    margin-left: 5%;
+}
+
+.text_box p{
+    margin: 2% 15% 3% 0;
+    font-size: 1rem;
+}
+
+.item_flow{
+    width: 80%;
+}
+
+.plan_menu02{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 320px 320px 320px 320px;
+    margin-top: 6%;
+    margin-bottom: 50px;
+    justify-content: center;
+
+}
+
+.plan_title{
+    text-align: center;
+    margin: 0 auto;
+}
+
+.plan_item04_box{
+    background: url(../img/plan04_background.webp) no-repeat;
+    border-radius: 10px;
+    margin-bottom: 10%;
+    position: relative;
+}
+
+.plan_item05_box{
+    background: url(../img/plan05_background.webp) no-repeat;
+    border-radius: 10px;
+    margin-bottom: 10%;
+    position: relative;
+}
+
+.plan_item06_box{
+    background: url(../img/plan06_background.webp) no-repeat;
+    border-radius: 10px;
+    margin-bottom: 10%;
+    position: relative;
+}
+
+.plan_item07_box{
+    background: url(../img/plan07_background.webp) no-repeat;
+    border-radius: 10px;
+    margin-bottom: 10%;
+    position: relative;
+}
+
+.item_text02{
+    display: flex;
+    position: absolute
+}
+
+.text_box02 p span, .text_box03 p span{
+    color: red;
+    font-weight: 600;
+}
+
+.text_box02 p, .text_box02 img, .text_box03 p, .text_box03 img{
+    text-align: left;
+    overflow: hidden;
+}
+
+.text_img{
+    width: 75%;
+}
+
+.text_box02 p, .text_box03 p{
+    padding-left: 5%;
+    overflow: hidden;
+}
+
+

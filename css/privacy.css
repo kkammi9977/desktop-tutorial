@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+.privacy ol li{
+    list-style-type: none;
+    counter-increment: cnt;
+    display: flex;
+    padding: 3%;
+    border-bottom: 2px dotted #7aed82;
+}
+
+.privacy ol li::before{
+    content:  "【"counter(cnt)"】";
+}
+
+.privacy ol li h5{
+    display: block;
+    text-align: left;
+    width: 38%;
+}
+
+.privacy ol li p{
+    display: inline-block;
+    text-align: left;
+    width: 72%;
+}

@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+.swiper{
+    background: url(../img/background.png) no-repeat;
+    background-size: cover;
+    position: relative;
+    height: 80%;
+}
+
+.swiper-slide {
+    opacity: .3; /* 左右のスライドを薄くする */
+    transform: scale(.8); /* 左右のスライドを小さくする */
+    transition: .7s; /* ゆっくり小さくさせる */
+    padding: 2% 0;
+}
+
+.swiper-slide img {
+    height: auto;
+    width: 100%;
+}
+
+.swiper-slide-active {
+    opacity: 1; /* 中央のスライドは薄くしない */
+    transform: scale(1); /* 中央のスライドは小さくしない */
+    z-index: 1; /* 中央のスライドを一番上にする */
+}
+
+
+/* 左右のスライド */
+.swiper-slide-prev,
+.swiper-slide-next,
+.swiper-slide-duplicate-prev,
+.swiper-slide-duplicate-next {
+    transform: scale(1);
+}

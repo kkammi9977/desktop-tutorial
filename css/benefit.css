@@ -1,0 +1,92 @@
+@charset "UTF-8";
+
+.benefit_text{
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1.5%;
+    background: rgba(237, 254, 230, 0.99);
+}
+
+.benefit_text h4{
+    text-align: center;
+    color: #06720e;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.benefit_text p{
+    font-size: 18px;
+    line-height: 150%;
+    text-align: left;
+    margin-left: 10%;
+    
+}
+
+.privilege{
+    margin-top: 50px;
+}
+
+.benefit_menu{
+    display: flex;
+    margin: 10%;
+    justify-content: center;
+}
+
+.list{
+    counter-reset: my-counter;
+    padding: 0;
+    
+}
+
+.list.later5{
+    counter-reset: my-counter5;
+    padding: 0;
+}
+
+.list li{
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    line-height: 2.4;
+    margin: 18px;
+    padding-left: 40px;
+    position: relative;
+    
+}
+
+.list li::before{
+    content: counter(my-counter);
+    counter-increment: my-counter;
+    background-color: #25c828;
+    border: 1px solid;
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 28px;
+    width: 28px;
+    color: #ffffff;
+    font-size: 90%;
+    line-height: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.list li h5{
+    line-height: 150%;
+    margin-bottom: 1.5%;
+}
+
+.list li p{
+    text-align: left;
+    font-size: 18px;
+    line-height: 150%;
+}
+
+.list li span{
+    color: red;
+    font-weight: 600;
+}
+

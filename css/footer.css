@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+footer{
+    width: 100%;
+    margin-top: 100px;
+}
+
+.address{
+    background: #1EAA38;
+}
+
+address{
+    padding:9px 0 7px;
+	color:#FFF;
+	font-size:12px !important;
+	line-height:1.2;
+	font-style:normal;
+	text-align:center;
+}

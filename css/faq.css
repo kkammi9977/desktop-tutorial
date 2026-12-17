@@ -1,0 +1,148 @@
+@charset "UTF-8";
+
+.anker_links ul{
+    display: flex;
+    margin: 3%;
+}
+
+.anker_links li{
+    display: block;
+    overflow: hidden;
+    width: calc(100% - 50px);
+    margin: 2.5%;
+    padding: 5px;
+    border: 2px solid #26ac5e;
+    border-radius: 10px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.anker_links li:hover{
+    box-shadow: 0 10px 30px #49e1bbea;
+}
+
+.anker_links li a.icf_arrow {
+    text-decoration: none;
+    position: relative;
+    display: block;
+    overflow: hidden;
+    height: 100%;
+    padding: 0.6em 0.5em;
+    font-size: 1rem;
+}
+
+.anker_links li a.icf_arrow::after{
+    content: " ➡　";
+    display: inline-block;
+    color: #26ac5e;
+    position: absolute;
+    right: 0.3%;
+    transition: all 0.3s ease-out;
+    position: absolute;
+} 
+
+.anker_links li a span{
+    display: inline-block;
+    width: calc(100% - 1em);
+    color: black;
+    font-weight: 600;
+    text-align: left;
+}
+
+.faq_menu h2{
+    text-align: left;
+    padding-left: 3%;
+    margin: 35px 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1fa155;
+    border-left: 3px solid #26ac5e;
+    background-color: rgb(249, 248, 226);
+}
+
+.faq_list_inner{
+    display: block;
+    border: 2px dotted #26ac5e;
+    border-radius: 10px;
+    list-style: none;
+    text-align: left;
+    margin-bottom: 2%;
+}
+
+.faq_list dd img{
+    display: block;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.faq_list dd p{
+    display: block;
+    overflow: hidden;
+    text-align: left;
+    padding-left: 5%;
+    text-indent: 0%;
+}
+
+.faq_list dd h5{
+    display: block;
+    padding-left: 8%;
+}
+
+.link01{
+    color: #1fa155;
+    text-decoration: underline;
+}
+
+.link01 img{
+    display: flex !important;
+    margin-left: 660px !important;
+    margin-top: -23px !important;
+    vertical-align: top;
+    border: none;  
+}
+
+.faq_list dt{
+    display: block;
+    overflow: hidden;
+    padding: 0.75em 0.5em 0.75em 1em;
+    list-style: none;
+    text-align: left;
+    background-color: rgba(149, 237, 157, 0.534);
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+.faq_list dd{
+    display: block;
+    overflow: hidden;
+    padding: 0.75em 0.5em 0.75em 1em;
+    list-style: none;
+    text-align: left;
+    margin-bottom: 2%;
+    margin: 0 auto;
+}
+
+.faq_list dd::before{
+    content: "A. ";
+    color: crimson;
+    font-weight: 800;
+    font-size: 30px;
+    padding-left: 28px;
+}
+
+.faq_list dt, .faq_list dd{
+    display: block;
+    overflow: hidden;
+    width: calc(100% - 2em);
+    text-indent: -1.5em;
+    font-size: 1.1rem;
+    padding: 1%;
+}
+
+.faq_list dt::before{
+    content: "Q. ";
+    color: rgb(13, 179, 13);
+    font-weight: 800;
+    font-size: 30px;
+    padding-left: 28px;
+}

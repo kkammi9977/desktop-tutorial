@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+.discount_inner{
+    width: 90%;
+    max-width: 1100px;
+    height: auto;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.discount_menu{
+    display: flex;
+    margin: 30px;
+    border-bottom: 2px dashed #ff7300;
+}
+
+.discount_menu.reverse{
+    flex-direction: row-reverse;
+}
+
+.menu_list{
+    width: 65%
+}
+
+.menu_list h3{
+    padding: 2.5rem 0 1rem 0;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.menu_list p{
+    text-align: left;
+    margin-left: 3%;
+    font-size: 17px;
+}
+
+.list_img{
+    padding: 2%;
+}
+
+.fadein{
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.fadein.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+

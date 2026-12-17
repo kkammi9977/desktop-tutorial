@@ -1,0 +1,667 @@
+@charset "UTF-8";
+
+#box_point{
+    background: url(../img/bg_point01.webp) no-repeat 0 0;
+    background-position: center;
+    height: max(100vh, 400px);
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.tooltip01 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    top: 170px;
+    right: 230px;
+    margin-bottom: 10px;
+}
+
+.description_top01 { /* ツールチップのスタイル */
+    width: 500px; /* 横幅 */
+    height: 130px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip_text{
+    display: inline-block;
+    text-align: left;
+    margin-left: 5px;
+}
+
+.tooltip_text h6{
+    font-size: 18px;
+    color: rgb(112, 225, 201);
+    font-weight: 600;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    line-height: normal;
+}
+
+.tooltip_text p{
+    color: #fff;
+    font-size: 0.85rem;
+}
+
+.tooltip_text p span01{
+    font-weight: 600;
+}
+
+.tooltip_text p span02{
+    color: rgb(244, 56, 56);
+    font-weight: 600;
+}
+
+.tooltip_text p span03{
+    color: #8bf793;
+}
+
+.tooltip01:hover .description_top01 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip02 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    top: 170px;
+    right: 250px;
+    margin-bottom: 10px;
+}
+
+.description_top02 { /* ツールチップのスタイル */
+    width: 570px; /* 横幅 */
+    height: 140px;
+    position: absolute;
+    left: 30%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.description_top02 img{
+    width: 180px;
+    height: 120px;
+    padding-top: 10px;
+}
+
+.tooltip02:hover .description_top02 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip03 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    top: 200px;
+    right: 320px;
+    margin-bottom: 10px;
+}
+
+.description_top03 { /* ツールチップのスタイル */
+    width: 500px; /* 横幅 */
+    height: 135px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip03:hover .description_top03 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip04 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    top: 250px;
+    right: 270px;
+    margin-bottom: 10px;
+}
+
+.description_top04 { /* ツールチップのスタイル */
+    width: 580px; /* 横幅 */
+    height: 138px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip04:hover .description_top04 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip05 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    top: 110px;
+    right: 180px;
+    margin-bottom: 10px;
+}
+
+.description_top05 { /* ツールチップのスタイル */
+    width: 550px; /* 横幅 */
+    height: 138px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip05:hover .description_top05 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip06 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 45px;
+    right: 120px;
+    margin-bottom: 10px;
+}
+
+.description_top06 { /* ツールチップのスタイル */
+    width: 750px; /* 横幅 */
+    height: 180px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.description_top06 img{
+    margin-top: 40px;
+}
+
+.tooltip06:hover .description_top06 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip07 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 510px;
+    left: 260px;
+    margin-bottom: 10px;
+}
+
+.description_top07 { /* ツールチップのスタイル */
+    width: 580px; /* 横幅 */
+    height: 140px;
+    position: absolute;   
+    top: 50%; /* Y軸の位置 */
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip_text h6 span{
+    color: #fff;
+    border: 2px solid red;
+    border-radius: 10%;
+    background: red;
+    padding: 2px;
+}
+
+.tooltip07:hover .description_top07 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip08 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 600px;
+    left: 330px;
+    margin-bottom: 10px;
+}
+
+.description_top08 { /* ツールチップのスタイル */
+    width: 500px; /* 横幅 */
+    height: 128px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip08:hover .description_top08 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip09 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 470px;
+    left: 310px;
+    margin-bottom: 10px;
+}
+
+.description_top09 { /* ツールチップのスタイル */
+    width:  600px; /* 横幅 */
+    height: 138px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip09:hover .description_top09 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip10 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 465px;
+    left: 380px;
+    margin-bottom: 10px;
+}
+
+.description_top10 { /* ツールチップのスタイル */
+    width: 500px; /* 横幅 */
+    height: 128px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip10:hover .description_top10 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip11 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 510px;
+    left: 260px;
+    margin-bottom: 10px;
+}
+
+.description_top11 { /* ツールチップのスタイル */
+    width: 590px; /* 横幅 */
+    height: 175px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.description_top11 img{
+   margin-top: 32px;
+}
+
+.tooltip11:hover .description_top11 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip12 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 475px;
+    left: 260px;
+    margin-bottom: 10px;
+}
+
+.description_top12 { /* ツールチップのスタイル */
+    width: 560px; /* 横幅 */
+    height: 145px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip12:hover .description_top12 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.tooltip13 { /* 補足説明するテキストのスタイル */
+    position: relative;
+    cursor: pointer;
+    bottom: 560px;
+    left: 150px;
+    margin-bottom: 10px;
+}
+
+.description_top13 { /* ツールチップのスタイル */
+    width: 500px; /* 横幅 */
+    height: 120px;
+    position: absolute;
+    left: 50%;
+    top: 80%; /* Y軸の位置 */
+    transform: translateX(-50%);
+    margin-bottom: 30px; /* テキストとの距離 */
+    padding: 8px;
+    border-radius: 10px; /* 角の丸み */
+    background-color: #6c6d6bbd;
+    text-align: center;
+    visibility: hidden; /* ツールチップを非表示に */
+    opacity: 0; /* 不透明度を0％に */
+    z-index: 1;
+    transition: 0.5s all; /* マウスオーバー時のアニメーション速度 */
+    display: flex;
+}
+
+.tooltip13:hover .description_top13 { /* マウスオーバー時のスタイル */
+    bottom: 100%; /* Y軸の位置 */
+    visibility: visible; /* ツールチップを表示 */
+    opacity: 1; /* 不透明度を100％に */
+}
+
+.install{
+    display: block;
+    width: 87%;
+    text-align: center;
+    margin: 50px auto;
+    background: cornsilk;
+    border-radius: 10%;
+}
+
+.install_tittle{
+    display: flex;
+    background: #07a412;
+    margin: 0 10%;
+    height: 60px;
+    border-radius: 10px;
+    align-items: center;
+    position: relative;
+}
+
+.install_tittle h4{
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-left: 10%;
+    position: absolute;
+}
+
+.install_tittle img{
+    width: 15%;
+    margin-left: 850px;
+    margin-top: 8%;
+    position: absolute;
+}
+
+.install_inner{
+    display: flex;
+    padding: 2%;
+}
+
+.install_text{
+    width: 60%;
+    margin-top: 2%;
+}
+
+.install_text h6{
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 1.5%;
+}
+
+.install_text li{
+    list-style: none;
+    text-align: left;
+    margin-bottom: 1%;
+}
+
+.install_text li span01{
+    font-size: 18px;
+    font-weight: bold;
+    color: #f35e0e;
+}
+
+.install_text li span02{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.install_text li p{
+    font-size: 18px;
+    margin-left: 2%;
+}
+
+.add{
+    border: 1.5px solid #07a412;
+    border-radius: 10px;
+    background: #e8f36f;
+}
+
+.install_img img{
+    margin-top: 78px;
+    margin-left: 15%;
+    border-radius: 10px;
+}
+
+.point02{
+    display: block;
+    width: 87%;
+    text-align: center;
+    background: url(../img/point02_backgrand.webp) no-repeat;
+    background-size: cover;
+    margin: 80px auto;
+    border-radius: 10%;
+}
+
+.point02_tittle{
+    border: 2px solid #ffae00;
+    border-radius: 10px;
+    background: #ffae00;
+    display: flex;
+    margin: 0 10%;
+    height: 60px;
+    align-items: center;
+    position: relative;
+}
+
+.point02_tittle h4{
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-left: 17%;
+    position: absolute;
+}
+
+.point02_tittle img{
+    display: block;
+    margin-left: 690px;
+    position: absolute;
+}
+
+.point02_list{
+    text-align: center;
+    margin: 40px 10% 20px 10%;
+    background-color: rgba(249, 225, 103, 0.466);
+    border-radius: 10px;
+    padding-bottom: 2%;
+}
+
+.point02_list li{
+    text-align: left;
+    padding: 1%;
+    list-style: none;
+}
+
+.point02_list li p{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    text-shadow: 1px 1px 0 #056418, -1px -1px 0 #056418, -1px 1px 0 #056418, 1px -1px 0 #056418, 0px 1px 0 #056418,  0-1px 0 #056418, -1px 0 0 #056418, 1px 0 0 #056418;
+    line-height: 180%;
+}
+
+.point02_list li p span01{
+    color: #ff8000;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: none;
+}
+
+.point02_list li p span02{
+    font-weight: bold;
+}
+
+.point02_list li p span03{
+    color: crimson;
+    text-shadow: none;
+    font-weight: 700;
+}
+
+@media screen and (min-width:768px){
+    #box_point02{
+        display: none;
+    }
+
+    .menu_list{
+        display: none;
+    }
+}
+    
+
